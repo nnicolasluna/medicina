@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Órdenes de Estudios</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+    <div class="container">
+        <nav class="nav">
+            <a href="index.html">Inicio</a>
+            <a href="pacientes.html">Pacientes</a>
+            <a href="turnos.html">Turnos</a>
+            <a href="historia.html">Historia Clínica</a>
+            <a href="prescripciones.html">Prescripciones</a>
+            <a href="estudios.html">Estudios</a>
+        </nav>
+
+        <h1>Órdenes de Estudios</h1>
+
+        <div class="section">
+            <div class="form-group">
+                <label>Seleccionar Paciente:</label>
+                <select id="paciente-select" style="max-width: 500px;">
+                    <option value="">Buscar paciente...</option>
+                </select>
+            </div>
+        </div>
+
+        <div id="paciente-content" style="display:none;">
+
+            <div class="section">
+                <h2>Nueva Orden</h2>
+                <form id="form-estudio">
+                    <input type="hidden" id="paciente_id_hidden">
+
+                    <div class="form-group">
+                        <label>Fecha *</label>
+                        <input type="date" id="fecha" required style="max-width: 200px;">
+                    </div>
+
+                    <div class="form-group">
+                        <label>Tipo de Estudio *</label>
+                        <select id="tipo_estudio" required>
+                            <option value="">Seleccionar...</option>
+                            <option value="Laboratorio">Análisis de Laboratorio</option>
+                            <option value="Radiografia">Radiografía</option>
+                            <option value="Ecografia">Ecografía</option>
+                            <option value="Tomografia">Tomografía</option>
+                            <option value="Resonancia">Resonancia Magnética</option>
+                            <option value="Cardiologia">Electrocardiograma / Holter</option>
+                            <option value="Otro">Otro</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Detalle / Observaciones</label>
+                        <textarea id="observaciones" placeholder="Especificar detalles del estudio solicitado..."
+                            required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-success">Generar Orden</button>
+                </form>
+            </div>
+
+            <div class="section">
+                <h2>Historial de Órdenes</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Fecha</th>
+                            <th>Tipo de Estudio</th>
+                            <th>Observaciones</th>
+                        </tr>
+                    </thead>
+                    <tbody id="tabla-estudios"></tbody>
+                </table>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="js/estudios.js"></script>
+</body>
+
+</html>

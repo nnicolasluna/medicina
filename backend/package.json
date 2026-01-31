@@ -1,0 +1,22 @@
+{
+  "name": "medico-backend",
+  "version": "1.0.0",
+  "description": "Sistema de Historial Clínico Local - Backend",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "init-db": "node -e \"require('./database.js').initDatabase()\""
+  },
+  "keywords": [
+    "historial",
+    "clinico",
+    "sqlite"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "sqlite3": "^5.1.7",
+    "sqlite": "^5.1.1",
+    "express": "^4.18.2"
+  }
+}

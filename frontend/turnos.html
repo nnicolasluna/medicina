@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agenda y Turnos</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+    <div class="container">
+        <nav class="nav">
+            <a href="index.html">Inicio</a>
+            <a href="pacientes.html">Pacientes</a>
+            <a href="turnos.html">Turnos</a>
+            <a href="historia.html">Historia Clínica</a>
+            <a href="prescripciones.html">Prescripciones</a>
+            <a href="estudios.html">Estudios</a>
+        </nav>
+
+        <h1>Agenda y Turnos</h1>
+
+        <!-- Formulario de Turnos -->
+        <div class="section">
+            <h2>Registrar Nuevo Turno</h2>
+            <form id="form-turno">
+
+                <div class="grid-2">
+                    <div class="form-group">
+                        <label for="paciente_id">Paciente *</label>
+                        <select id="paciente_id" required>
+                            <option value="">Cargando pacientes...</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="fecha">Fecha *</label>
+                        <input type="date" id="fecha" required>
+                    </div>
+                </div>
+
+                <div class="grid-2">
+                    <div class="form-group">
+                        <label for="hora">Hora *</label>
+                        <input type="time" id="hora" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="estado">Estado</label>
+                        <select id="estado">
+                            <option value="espera">En Espera</option>
+                            <option value="atendido">Atendido</option>
+                            <option value="cancelado">Cancelado</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="observaciones">Observaciones</label>
+                    <textarea id="observaciones"></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-success">Registrar Turno</button>
+            </form>
+        </div>
+
+        <!-- Listado de Turnos -->
+        <div class="section">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 15px;">
+                <h2>Turnos del Día</h2>
+                <div>
+                    <input type="date" id="filtro-fecha" style="width: auto;">
+                    <button id="btn-hoy" class="btn btn-small">Hoy</button>
+                </div>
+            </div>
+
+            <div id="mensaje"></div>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Hora</th>
+                        <th>Paciente</th>
+                        <th>Estado</th>
+                        <th>Observaciones</th>
+                        <th>Acciones</th>
+                    </tr>
+                </thead>
+                <tbody id="tabla-turnos">
+                    <tr>
+                        <td colspan="5" class="loading">Cargando turnos...</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <script src="js/turnos.js"></script>
+</body>
+
+</html>
