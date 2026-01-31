@@ -129,12 +129,28 @@ app.use((err, req, res, next) => {
 // INICIAR SERVIDOR
 // ============================================
 
-// Inicializar base de datos y luego arrancar servidor
-db.initDatabase().then(() => {
-    app.listen(PORT, () => {
-        console.log(`✅ Servidor corriendo en http://localhost:${PORT}`);
-        console.log(`📁 Sirviendo archivos desde: ${path.join(__dirname, '../frontend')}`);
+// ============================================
+// INICIAR SERVIDOR
+// ============================================
+
+const startServer = () => {
+    return new Promise((resolve, reject) => {
+        db.initDatabase().then(() => {
+            const server = app.listen(PORT, () => {
+                console.log(`✅ Servidor corriendo en http://localhost:${PORT}`);
+                console.log(`📁 Sirviendo archivos desde: ${path.join(__dirname, '../frontend')}`);
+                resolve(server);
+            });
+        }).catch(err => {
+            console.error('❌ Error fatal al iniciar:', err);
+            reject(err);
+        });
     });
-}).catch(err => {
-    console.error('❌ Error fatal al iniciar:', err);
-});
+};
+
+// Si se ejecuta directamente (node server.js)
+if (require.main === module) {
+    startServer();
+}
+
+module.exports = { app, startServer };

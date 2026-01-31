@@ -1,0 +1,26 @@
+{
+    "name": "historial-clinico-local-electron",
+    "version": "1.0.0",
+    "description": "Aplicación de escritorio para Historial Clínico Local",
+    "main": "main.js",
+    "scripts": {
+        "start": "electron .",
+        "build": "electron-builder"
+    },
+    "keywords": [
+        "electron",
+        "historial",
+        "clinico"
+    ],
+    "author": "",
+    "license": "MIT",
+    "dependencies": {
+        "express": "^4.18.2",
+        "sqlite": "^5.1.1",
+        "sqlite3": "^5.1.7"
+    },
+    "devDependencies": {
+        "electron": "^33.0.0",
+        "electron-builder": "^24.13.3"
+    }
+}

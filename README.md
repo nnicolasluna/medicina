@@ -59,3 +59,17 @@ La base de datos se guarda automáticamente en:
 
 ---
 Desarrollado para ser simple, rápido y útil.
+
+## 🖥️ Versión de Escritorio (Electron)
+
+Ahora puedes ejecutar el sistema como una aplicación de escritorio independiente.
+
+### Ejecución
+1. En la carpeta raíz del proyecto:
+   ```bash
+   npm install      # Instala dependencias (si no lo has hecho)
+   npm start        # Inicia la aplicación de escritorio
+   ```
+
+2. Se abrirá una ventana con la aplicación lista para usarse.
+
