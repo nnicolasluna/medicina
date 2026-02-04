@@ -1,55 +1,74 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sistema de Historial Clínico</title>
+    <title>Sistema de Gestión Médica</title>
     <link rel="stylesheet" href="css/styles.css">
+    <!-- Opción de fuente moderna (si hay internet, mejora la vista) -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 </head>
+
 <body>
     <div class="container">
-        <h1>Sistema de Historial Clínico Local</h1>
-        
-        <div style="text-align: center; margin: 40px 0;">
-            <h2>Bienvenido al Sistema de Gestión Médica</h2>
-            <p style="color: #7f8c8d; margin-bottom: 30px;">
-                Sistema simple y funcional para gestión de pacientes, turnos e historias clínicas
+
+        <header class="hero-section">
+            <h1 class="hero-title">Gestión Médica Profesional</h1>
+            <p class="hero-subtitle">
+                Sistema integral para la administración eficiente de pacientes, historias clínicas y turnos.
             </p>
-            
-            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; margin-top: 30px;">
-                
-                <div class="section" style="text-align: center;">
-                    <h3>👤 Pacientes</h3>
-                    <p>Gestión de pacientes</p>
-                    <a href="pacientes.html" class="btn" style="margin-top: 10px; display: inline-block;">Ir a Pacientes</a>
-                </div>
-                
-                <div class="section" style="text-align: center;">
-                    <h3>📅 Turnos</h3>
-                    <p>Agenda y citas</p>
-                    <a href="turnos.html" class="btn" style="margin-top: 10px; display: inline-block;">Ir a Turnos</a>
-                </div>
-                
-                <div class="section" style="text-align: center;">
-                    <h3>📋 Historia Clínica</h3>
-                    <p>Registro de consultas</p>
-                    <a href="historia.html" class="btn" style="margin-top: 10px; display: inline-block;">Ir a Historia</a>
-                </div>
-                
-                <div class="section" style="text-align: center;">
-                    <h3>💊 Prescripciones</h3>
-                    <p>Recetas médicas</p>
-                    <a href="prescripciones.html" class="btn" style="margin-top: 10px; display: inline-block;">Ir a Prescripciones</a>
-                </div>
-                
-                <div class="section" style="text-align: center;">
-                    <h3>🔬 Estudios</h3>
-                    <p>Órdenes de estudios</p>
-                    <a href="estudios.html" class="btn" style="margin-top: 10px; display: inline-block;">Ir a Estudios</a>
-                </div>
-                
+        </header>
+
+        <main class="dashboard-grid">
+
+            <!-- Pacientes -->
+            <div class="card-nav">
+                <span class="card-icon">👤</span>
+                <h2 class="card-title">Pacientes</h2>
+                <p class="card-description">Administre la base de datos de sus pacientes y sus datos personales.</p>
+                <a href="pacientes.html" class="btn btn-primary">Acceder</a>
             </div>
-        </div>
+
+            <!-- Turnos -->
+            <div class="card-nav">
+                <span class="card-icon">📅</span>
+                <h2 class="card-title">Turnos</h2>
+                <p class="card-description">Gestione la agenda, citas y reprogramaciones de manera ágil.</p>
+                <a href="turnos.html" class="btn btn-primary">Acceder</a>
+            </div>
+
+            <!-- Historia Clínica -->
+            <div class="card-nav">
+                <span class="card-icon">📋</span>
+                <h2 class="card-title">Historia Clínica</h2>
+                <p class="card-description">Registro detallado de consultas, evoluciones y antecedentes.</p>
+                <a href="historia.html" class="btn btn-primary">Acceder</a>
+            </div>
+
+            <!-- Prescripciones -->
+            <div class="card-nav">
+                <span class="card-icon">💊</span>
+                <h2 class="card-title">Prescripciones</h2>
+                <p class="card-description">Emisión y control de recetas médicas y medicamentos.</p>
+                <a href="prescripciones.html" class="btn btn-primary">Acceder</a>
+            </div>
+
+            <!-- Estudios -->
+            <div class="card-nav">
+                <span class="card-icon">🔬</span>
+                <h2 class="card-title">Estudios</h2>
+                <p class="card-description">Solicitudes de estudios complementarios y seguimiento de resultados.</p>
+                <a href="estudios.html" class="btn btn-primary">Acceder</a>
+            </div>
+
+        </main>
+
+        <footer style="text-align: center; margin-top: 3rem; color: var(--text-muted); font-size: 0.9rem;">
+            <p>&copy; 2026 Sistema de Gestión Médica - Versión Local</p>
+        </footer>
+
     </div>
 </body>
+
 </html>
