@@ -69,8 +69,8 @@ h6 {
 }
 
 h1 {
-    font-size: 2rem;
-    margin-bottom: 1rem;
+    font-size: 0.8rem;
+    /* margin-bottom: 1rem; */
     color: var(--primary-color);
 }
 
@@ -99,8 +99,8 @@ p {
 /* Header / Hero Section */
 .hero-section {
     text-align: center;
-    padding: 3rem 1rem;
-    margin-bottom: 3rem;
+    padding: 1rem;
+    margin-bottom: 1rem;
     background: linear-gradient(135deg, var(--bg-card) 0%, #eff6ff 100%);
     border-radius: var(--border-radius);
     box-shadow: var(--shadow-sm);
@@ -124,15 +124,15 @@ p {
 /* Grid de Tarjetas (Inicio) */
 .dashboard-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-    gap: 2rem;
+    grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+    gap: 1rem;
 }
 
 /* Componente Tarjeta (Card) */
 .card-nav {
     background: var(--bg-card);
     border-radius: var(--border-radius);
-    padding: 2rem;
+    padding: 1rem;
     text-align: center;
     transition: all 0.3s ease;
     border: 1px solid var(--border-color);
